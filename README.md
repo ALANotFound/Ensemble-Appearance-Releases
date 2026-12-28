@@ -8,6 +8,4 @@ RimWorld 1.6 / 1.7 · Beta v0.1.12
 
 下载 ZIP，解压后将 `Ensemble-Appearance` 文件夹放入游戏的 Mods 目录。需要 Harmony 和 HAR；角色与服装由对应内容包提供。更新后重启游戏，并提前备份存档。
 
-本库保存发行包、校验文件、发布说明及工坊配图。[源码仓库](https://github.com/ALANotFound/Ensemble-Framework)。
-
-页面内容与图片由源码仓库的 publishing 配置维护，版本更新说明以各版本 Release 为准。
+可在[版本记录](CHANGELOG.md)查看历史改动。各版本的下载文件、校验信息和更新说明见 [GitHub Releases](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases)。
