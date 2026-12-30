@@ -2,13 +2,13 @@
 
 <!-- release-info:start -->
 
-**群像外观框架 v0.1.14** · RimWorld 1.6 / 1.7 · Beta
+**群像外观框架 v0.1.15** · RimWorld 1.6 / 1.7 · Beta
 
 为群像内容包提供外观渲染、表情、发梢与衣摆动态和衣橱预览。
 
 **本 ZIP 只包含「群像外观框架」一个 Mod。** 需要 Harmony 和 HAR。框架本身不含角色，请搭配边缘崩坏群像或[边缘原神群像](https://github.com/ALANotFound/RimGenshin-Characters-Releases)，也可同时启用两个内容包。内容包均放在框架之后。
 
-**[下载 Ensemble-Appearance_0.1.14.zip](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases/download/v0.1.14/Ensemble-Appearance_0.1.14.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570356)
+**[下载 Ensemble-Appearance_0.1.15.zip](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases/download/v0.1.15/Ensemble-Appearance_0.1.15.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570356)
 
 ### 边缘崩坏系列怎么选？
 
@@ -26,7 +26,7 @@
 2. 将解压出的 `Ensemble-Appearance` 文件夹放入游戏的 `Mods` 目录，确认路径为 `Mods/Ensemble-Appearance/About/About.xml`。
 3. 按上表启用并排序，重启游戏。
 
-[本版更新说明](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases/tag/v0.1.14) · [历史版本](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases)
+[本版更新说明](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases/tag/v0.1.15) · [历史版本](https://github.com/ALANotFound/Ensemble-Appearance-Releases/releases)
 
 <!-- release-info:end -->
 
